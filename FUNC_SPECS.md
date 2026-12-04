@@ -82,6 +82,7 @@ The platform targets **base-game, 4-player Catan only**, and includes **player-t
 - **4-Player Sparring Mode (FR-09, UI-06):** The user plays complete 4-player games against three bots.
 - **Responsive Background Processing (NFR-02, NFR-03, NFR-05):** The user experiences an unblocked, responsive web client with real-time progress indicators while computational rollouts run asynchronously.
 - **Account History & Session Tracking (FR-12, UI-07):** The user creates an account to save practice matches, access past reviews, and track learning progress over time.
+- **Cloud Scaled Storage (NFR-06):** The user experiences rapid review turnarounds backed by cloud architecture and reliable storage for historical game archives.
 
 **Phase 3: Extensions / Advanced Capabilities**
 
@@ -89,7 +90,6 @@ The platform targets **base-game, 4-player Catan only**, and includes **player-t
 - **Structured Table-Talk & Persuasion:** The user practices negotiation with bot opponents who provide game-state-grounded messages to propose trades, point out the table leader, or stay quiet (avoid unwanted attention).
 - **Configurable Bot Play Styles:** The user picks and practices against bots with different play styles: how it trades, whom it targets, whether it holds grudges, and how predictable it is. Each bot's game plan (e.g. ore/wheat/sheep, wood/brick, ports and trading) comes from its board position and seat.
 - **The Arena:** The user views automated bot-vs-bot tournaments with Elo ratings, including benchmarks against external bots.
-- **Cloud Scaled Storage (NFR-06):** The user experiences rapid review turnarounds backed by cloud architecture and reliable storage for historical game archives.
 
 #### Out of scope
 
